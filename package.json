@@ -1,0 +1,31 @@
+{
+  "name": "web-crawler",
+  "version": "1.0.0",
+  "description": "Web crawler that bypasses Cloudflare and similar protections using a stealth browser",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "crawl": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "crawl": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts"
+  },
+  "keywords": ["crawler", "cloudflare", "scraper", "puppeteer", "stealth"],
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^24.15.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
